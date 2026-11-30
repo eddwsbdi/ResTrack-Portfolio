@@ -408,6 +408,43 @@ The API provides CRUD operations through GET, POST, PUT and DELETE requests.
 
 Refer to the individual controller classes for the exact request and response structures.
 
+## Example Result/Output
+
+### 1. Research Projects
+Base URL: `http://localhost:8080/api/research-projects`
+#### i. GET 
+<img width="1470" height="956" alt="Screenshot 2026-11-13 at 10 41 02 PM" src="https://github.com/user-attachments/assets/dd9de69e-3dd3-4f9f-aed7-31ffb4909239" />
+
+#### ii. GET {id}	
+<img width="1470" height="956" alt="Screenshot 2026-11-13 at 10 45 25 PM" src="https://github.com/user-attachments/assets/f643f2e7-d678-42fb-9de6-48d34f09d8b4" />
+
+#### iii. POST 
+<img width="1470" height="956" alt="Screenshot 2026-11-13 at 10 41 38 PM" src="https://github.com/user-attachments/assets/c9f09db9-f8e7-45a7-8080-9403289c7dee" />
+
+#### iv. PUT 
+<img width="1470" height="956" alt="Screenshot 2026-11-13 at 10 42 36 PM" src="https://github.com/user-attachments/assets/47fdf1a4-89ec-4c12-83bb-b4ec00a790c7" />
+
+#### v. DELETE 
+<img width="1470" height="956" alt="Screenshot 2026-11-13 at 10 43 00 PM" src="https://github.com/user-attachments/assets/1a3e068d-577b-4111-bd93-be5808153bc9" />
+
+### 2. Staff
+Base URL: `http://localhost:8080/api/staff`
+
+#### i. GET 
+<img width="1470" height="956" alt="Screenshot 2026-11-13 at 10 49 35 PM" src="https://github.com/user-attachments/assets/c97d7cb5-eb26-4cd6-ac72-2af2e08ef56a" />
+
+#### ii. GET {id}	
+<img width="1470" height="956" alt="Screenshot 2026-11-13 at 10 49 48 PM" src="https://github.com/user-attachments/assets/fe30f003-55e1-47ab-9fab-b8bf93c3a55d" />
+
+#### iii. POST 
+<img width="1470" height="956" alt="Screenshot 2026-11-13 at 10 50 00 PM" src="https://github.com/user-attachments/assets/968d34f3-fa2f-43d7-8da8-c531ad5cccac" />
+
+#### iv. PUT 
+<img width="1470" height="956" alt="Screenshot 2026-11-13 at 10 52 15 PM" src="https://github.com/user-attachments/assets/621f274c-41d9-49b4-bb13-90ffe4bb6c81" />
+
+#### v. DELETE 
+<img width="1470" height="956" alt="Screenshot 2026-11-13 at 10 52 22 PM" src="https://github.com/user-attachments/assets/6ed77879-466c-4960-a0ef-5784e4abf0b8" />
+
 ## Database
 
 The project uses PostgreSQL with two SQL scripts:
