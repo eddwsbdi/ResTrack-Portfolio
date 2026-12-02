@@ -27,7 +27,7 @@ ResTrack uses PostgreSQL for data storage and Docker Compose for running the app
 | Spring Web | REST API development |
 | Spring Data JPA | Database operations |
 | Hibernate | Object-relational mapping |
-| PostgreSQL 18 | Relational database |
+| PostgreSQL 18.6 | Relational database |
 | Maven | Dependency management and build |
 | Docker | Application containerisation |
 | Docker Compose | Application and database orchestration |
