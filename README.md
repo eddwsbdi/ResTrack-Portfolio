@@ -22,7 +22,7 @@ ResTrack uses PostgreSQL for data storage and Docker Compose for running the app
 
 | Technology | Purpose |
 |---|---|
-| Java 21 | Programming language |
+| Java 25 | Programming language |
 | Spring Boot 3.5.6 | Backend framework |
 | Spring Web | REST API development |
 | Spring Data JPA | Database operations |
